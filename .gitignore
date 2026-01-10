@@ -1,0 +1,21 @@
+# Ignorar arquivos objeto
+*.o
+
+# Ignorar executáveis (sem extensão)
+a.out
+*.out
+*.exe
+
+# Ignorar arquivos de dependência
+*.d
+
+# Ignorar bibliotecas compiladas
+*.so
+*.dll
+*.dylib
+
+# Ignorar diretórios de build
+/build/
+/bin/
+/obj/
+/dist/

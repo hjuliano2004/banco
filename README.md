@@ -1,1 +1,3 @@
 # banco
+
+exclusivo para linux
