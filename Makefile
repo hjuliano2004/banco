@@ -24,6 +24,7 @@ all: $(TARGET)
 
 $(TARGET): $(OBJS)
 	$(CC) $(CFLAGS) -o $@ $^
+	rm -f $(OBJS)
 
 clean:
 	rm -f $(OBJS) $(TARGET)

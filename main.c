@@ -7,11 +7,15 @@
 #include "services/cadastro/cadastro.h"
 #include "services/login/login.h"
 
+
+void padroes();//faz inicialização de usuarios padrão
+
 int main(){
 
     int desligar = 0;
 
     inicializarLista();
+        padroes();
 
         char confirm[4];
         int option = 0;
@@ -46,4 +50,22 @@ int main(){
     system("clear");
 
     return 0;
+}
+
+
+void padroes(){
+
+    Usuario lista[5] = {
+    {0, 25, "133.344.229-01", "Andrade Souza", 3570.45, 'h'},
+    {0, 30, "222.111.333-44", "Maria Oliveira", 4200.00, 'm'},
+    {0, 19, "555.666.777-88", "Carlos Silva", 1500.75, 'h'},
+    {0, 42, "999.888.777-66", "Fernanda Costa", 9800.20, 'm'},
+    {0, 28, "111.222.333-55", "João Pereira", 2750.90, 'h'}
+};
+
+for(int i=0;i<5;i++){
+    add(lista[i]);
+}
+
+
 }

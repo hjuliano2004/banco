@@ -2,6 +2,7 @@
 #define USUARIO_H
 
 typedef struct {
+    int id;
     int idade;
     char cpf[15];
     char nome[64];
@@ -15,8 +16,11 @@ typedef struct{
 } list;
 
 extern list lista;
+extern int sequencia;
 
 void add(Usuario novo);
+
+Usuario porId(int id);
 
 void inicializarLista();
 
