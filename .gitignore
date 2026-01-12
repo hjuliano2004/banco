@@ -14,6 +14,7 @@ a.out
 *.dll
 *.dylib
 
+*.zip
 # Ignorar diretórios de build
 /build/
 /bin/

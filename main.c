@@ -6,6 +6,7 @@
 #include "entities/usuario.h"
 #include "services/cadastro/cadastro.h"
 #include "services/login/login.h"
+#include "ultilis/entradas.h"
 
 
 void padroes();//faz inicialização de usuarios padrão
@@ -28,9 +29,7 @@ int main(){
         printf("1 - Fazer cadastro\n");
         printf("2 - Login\n");
 
-        fgets(confirm, sizeof(confirm), stdin);
-
-        option = confirm[0] - '0';
+        option = lerInteiro("");
 
         switch (option){
         case 0:
