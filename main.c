@@ -24,9 +24,9 @@ int main(){
         system("clear");
 
 
-        printf("0 - desligar sistema \n");
-        printf("1 - fazer cadastro\n");
-        printf("2 - login\n");
+        printf("0 - Desligar o sistema \n");
+        printf("1 - Fazer cadastro\n");
+        printf("2 - Login\n");
 
         fgets(confirm, sizeof(confirm), stdin);
 

@@ -20,7 +20,9 @@ extern int sequencia;
 
 void add(Usuario novo);
 
-Usuario porId(int id);
+Usuario* porId(int id);
+
+int deposito(int id, int soma);
 
 void inicializarLista();
 
