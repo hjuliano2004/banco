@@ -14,14 +14,15 @@ list all() {
     return lista;
 }
 
-Usuario porId(int id){
+Usuario* porId(int id){
 
     for(int i=0;i<lista.length;i++){
         if(id==lista.array[i].id){
-            return lista.array[i];
+            return &lista.array[i];
         }
     }
 
+    return NULL;
 }
 
 void add(Usuario novo) {
@@ -43,3 +44,20 @@ void add(Usuario novo) {
 
     lista.array[lista.length - 1] = novo;
 }
+
+
+int deposito(int id, int soma){
+
+    Usuario* usuario = porId(id);
+
+    if(usuario == NULL){
+        return 1;
+    }
+    if(soma <= 0){
+        return 2;
+    }
+
+    usuario->saldo += soma;
+    
+    return 0;
+};

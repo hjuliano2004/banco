@@ -29,7 +29,7 @@ void cadastro(){
         add(usuario);
         printf("Conta criada com sucesso!\n");
         printf("Para sair  pressione 'ENTER'\n");
-        getchar(); // lê o ENTER
+        getchar();
     }
 }
 
